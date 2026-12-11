@@ -105,6 +105,14 @@ function createApp() {
 
   app.use('/api', apiLimiter);
 
+  app.get('/', (_req, res) => {
+    res.status(200).json({
+      success: true,
+      service: 'TRACEBACK API',
+      health: '/api/health',
+    });
+  });
+
   app.get('/api/health', (_req, res) => {
     const aiConfig = getAIConfig();
     res.status(200).json({
