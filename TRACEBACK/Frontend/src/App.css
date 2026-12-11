@@ -1,0 +1,5 @@
+/* Layout and subtle SOC polish */
+.soc-grid-bg {
+  background-image: radial-gradient(rgba(59, 130, 246, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
